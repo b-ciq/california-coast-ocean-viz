@@ -1,0 +1,85 @@
+# Environment and secrets
+.env
+.env.local
+*.key
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+build/
+dist/
+.venv
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files (large datasets)
+# SST data - cached daily files (can be re-downloaded)
+data/sst_*.csv
+data/*test*.csv
+data/*_test.csv
+
+# Large bathymetry files (can be re-downloaded)
+data/*.tif
+data/*.nc
+data/*.zip
+data/*.npz
+
+# Keep structure
+!data/.gitkeep
+!data/README.md
+
+# Outputs
+# Animation frames (many small files)
+outputs/seasonal/*.png
+outputs/seasonal/*.jpg
+
+# Test/temporary outputs
+outputs/*test*.png
+outputs/*TEST*.png
+outputs/*broken*.png
+outputs/*backup*.png
+
+# Optional: uncomment to exclude all output images
+# outputs/*.png
+# outputs/*.jpg
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+*.cache
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Project-specific
+# Archive folder
+notebooks/archive/
+notebooks/OLD_*.ipynb
+
+# Broken/deprecated
+*.BROKEN*
+*.DO_NOT_USE*

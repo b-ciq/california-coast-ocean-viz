@@ -1,0 +1,38 @@
+# Core scientific computing
+numpy>=1.24
+scipy>=1.11
+pandas>=2.0
+
+# NetCDF and geospatial data handling
+xarray>=2023.10
+netcdf4>=1.6
+h5netcdf>=1.2
+dask>=2023.10
+bottleneck
+rasterio>=1.3
+
+# Cartography and mapping
+cartopy>=0.22
+shapely>=2.0
+pyproj>=3.6
+
+# Visualization
+matplotlib>=3.8
+cmocean>=3.0
+colorcet
+
+# Data download utilities
+requests>=2.31
+aiohttp>=3.9
+erddapy>=2.1
+pooch>=1.8
+
+# Jupyter environment
+jupyterlab>=4.0
+ipywidgets>=8.1
+ipympl
+
+# Utilities
+tqdm
+pyyaml
+python-dotenv>=1.0
